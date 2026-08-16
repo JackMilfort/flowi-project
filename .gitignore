@@ -1,0 +1,7 @@
+.dart_tool/
+build/
+.DS_Store
+*.iml
+.idea/
+.kilo/
+.qodo/

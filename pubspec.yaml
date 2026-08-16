@@ -1,0 +1,35 @@
+name: flowi
+description: "Gamified savings app - Top Tier Experience"
+publish_to: 'none'
+version: 0.3.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.38.0
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  provider: ^6.1.5
+  google_fonts: ^6.3.3
+  flutter_animate: ^4.5.2
+  shared_preferences: ^2.5.5
+  intl: ^0.19.0
+  uuid: ^4.6.0
+  cupertino_icons: ^1.0.9
+  flame_rive: ^1.11.2
+  lottie: ^3.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flame_lint: ^1.4.1
+
+flutter:
+  uses-material-design: true
+  # Assets vacíos por ahora (usamos gráficos procedurales de alto nivel)
+  assets: []
